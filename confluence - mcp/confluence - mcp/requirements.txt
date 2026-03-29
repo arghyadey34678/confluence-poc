@@ -1,0 +1,4 @@
+mcp
+atlassian-python-api
+python-dotenv
+urllib3
